@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+  font-family: sans-serif;
+  background: #70c5ce;
+  color: white;
+  text-align: center;
+}
+.screen {
+    display: none;
+  padding-top: 50px;
+}
+.screen.active{
+    display: block;
+}
+button{
+ padding: 10px 20px;
+  font-size: 18px;
+  margin-top: 15px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+}
+#gamecanvas{
+    background: skyblue;
+  border: 2px solid #000;
+  display: block;
+  margin: 0 auto;
+}
+#timerdisplay{
+     margin-top: 10px;
+  font-size: 20px;
+}
+#colorselector{
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+.coloroption{
+    width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid white;
+  transition: transform 0.2s, border 0.2s;
+}
+.coloroption:hover{
+    transform: scale(1.2);
+  border-color: gold;
+}
+.coloroption.selected{
+    border-color: blueviolet;
+  box-shadow: 0 0 10px blueviolet;
+}

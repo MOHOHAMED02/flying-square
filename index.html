@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+ <div id="menuscreen" class="screen active">
+  <h1>space ship</h1>
+  <button id="playbtn">play</button>
+
+  <div id="colorselector">
+    <span class="coloroption" data-color="red" style="background-color: red;"></span>
+    <span class="coloroption" data-color="black" style="background-color: black;"></span>
+    <spane class="coloroption" data-color="gray" style="background-color: gray;"></spane>
+  </div>
+ </div> 
+
+ <div id="gamescreen" class="screen">
+  <canvas id="gamecanvas" width="1000" height="600"></canvas>
+  <div id="timerdisplay">time: <span id="timer">0</span>s</div>
+ </div>
+
+ <div id="gameoverscreen" class="screen">
+  <h1>game over</h1>
+  <p>your score: <span id="finalscore">0</span>seconds</p>
+  <button id="restartbtn">restart</button>
+  <button id="backtomenu">menu</button>
+ </div>
+<script src="script.js"></script>
+</body>
+</html>
